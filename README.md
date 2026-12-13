@@ -1,11 +1,12 @@
-# small.co.kr → small.kr 이동용 저장소
+# small.co.kr 안내 페이지
 
-이 저장소는 GitHub Pages로 **small.co.kr**을 받아서 같은 경로의 **https://small.kr**로 넘깁니다.
-예: `https://small.co.kr/vet/` → `https://small.kr/vet/`
+양도세 계산 앱 서버가 준비될 때까지 GitHub Pages로 **small.co.kr**에 "준비 중" 페이지를 보여줍니다.
+small.kr(Vet Apps)로 넘기지 않습니다.
 
 - `CNAME`: small.co.kr
-- `index.html`: 첫 화면 접속 시 이동
-- `404.html`: 그 밖의 모든 경로(/vet/, /vet-calc/ 등) 접속 시 같은 경로로 이동
+- `index.html`, `404.html`: 같은 안내 페이지
+
+서버를 연결할 때는 DNS의 A 레코드를 새 서버로 바꾸고 이 저장소의 Pages를 끕니다.
 
 ## DNS (아이네임즈 네임서비스, small.co.kr)
 | 종류 | 호스트 | 값 |
